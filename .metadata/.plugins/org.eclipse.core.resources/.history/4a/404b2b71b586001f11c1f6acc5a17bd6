@@ -1,0 +1,11 @@
+package coding.dsa.binary.search;
+
+public class FirstAndLastIndex {
+
+	public static void main(String[] args) {
+		
+		int arr[] = {2,5,7,7,7,7,7,8,19,25};
+
+	}
+
+}

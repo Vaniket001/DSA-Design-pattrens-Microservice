@@ -1,0 +1,20 @@
+package coding.dsa.sorting;
+
+public class InsertionSort {
+
+	public static void main(String[] args) {
+		
+		int arr[] = {9,5,-7,3,1,-15,21,11};
+
+	}
+	
+	public static void insertionSorting(int arr[]) {
+		
+	}
+
+	private static void swap(int arr[], int first, int second) {
+		int temp = arr[first];
+		arr[first] = arr[second];
+		arr[second] = temp;
+	}
+}

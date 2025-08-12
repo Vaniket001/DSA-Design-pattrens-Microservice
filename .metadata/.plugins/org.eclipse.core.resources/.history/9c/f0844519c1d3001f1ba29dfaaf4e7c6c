@@ -1,0 +1,12 @@
+package com.coding.stream.nonterminal;
+
+
+// Terminal Operations
+// forEach(), toArray(), reduce(), collect(), count(), anyMatch(), allMatch(), nonMatch(), findFirst(), findAny() ...
+public class NonTerminalOperationTest {
+
+	public static void main(String[] args) {
+
+	}
+
+}

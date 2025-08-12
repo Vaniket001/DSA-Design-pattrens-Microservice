@@ -1,0 +1,13 @@
+package com.project.stack;
+
+public class CustomQueueMain {
+
+	public static void main(String[] args) {
+
+		CustomQueue cq = new CustomQueue(4);
+		
+		cq.insert(5);
+		cq.insert(10);
+	}
+
+}

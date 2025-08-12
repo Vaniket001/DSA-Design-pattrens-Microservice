@@ -1,0 +1,32 @@
+package coding.dsa.recursion.arrays;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class RecursionLinearSearch {
+
+	public static void main(String... args) {
+
+		int arr[] = { 5, 1, 9, 7, 6, 14 };
+		int target = 14;
+
+		System.out.println("findTargetElementIndex :: " + findTargetElementIndex(arr, target, 0));
+	}
+
+	public static int findTargetElementIndex(int arr[], int target, int index) {
+
+		if (index == arr.length)
+			return -1;
+
+		return arr[index] != target ? findTargetElementIndex(arr, target, index + 1) : index;
+	}
+
+	static List<Integer> allIndex = new ArrayList<>();
+
+	public static void findAllTargetElementIndex(int arr[], int target, int index) {
+		
+		if(index == arr.length) return;
+		
+		arr[index] != target ? findAllTargetElementIndex(arr, target, index+1) : allIndex.add(index);
+     }
+}

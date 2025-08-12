@@ -1,0 +1,55 @@
+package com.coding.stream.nonterminal;
+
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Optional;
+import java.util.Set;
+
+// Terminal Operations
+// forEach(), toArray(), reduce(), collect(), count(), anyMatch(), allMatch(), nonMatch(), findFirst(), findAny() ...
+public class NonTerminalOperationTest {
+
+	public static void main(String[] args) {
+		
+		//reduce()
+		List<String> stringList = Arrays.asList("1","2","3","A","B","C","D");
+		Optional<String> reduceVal = stringList.stream().reduce((val,combineVal)-> val + combineVal);
+		System.out.println(reduceVal.get());
+		
+		List<Integer> integerList1 = Arrays.asList(5,10,50,20,35,40,30);
+		Optional<Integer> addInteger = integerList1.stream().reduce((a,b)->a+b);
+		System.out.println("Total Sum :: " + addInteger.get());
+		
+		Set<String> fruites = new HashSet<>();
+		fruites.add("One Apple");
+		fruites.add("Two Bananas");
+		fruites.add("One Orange");
+		fruites.add("Three Mangoes");
+		fruites.add("Two Guavas");
+		
+		// anyMatch()
+		boolean anyMatchWithOne =fruites.stream().anyMatch(fruit -> fruit.startsWith("One"));
+		System.out.println("anyMatchWithOne :: " + anyMatchWithOne);
+		
+		// allMatch()
+		boolean allMatchWithOne = fruites.stream().allMatch(fruit -> fruit.startsWith("One"));
+		System.out.println("allMatchWithOne :: " + allMatchWithOne);
+
+		// allMatch()
+		boolean noneMatchWithOne = fruites.stream().noneMatch(fruit -> fruit.startsWith("One1"));
+		System.out.println("noneMatchWithOne :: " + noneMatchWithOne);
+		
+		
+		List<String> listOfElements = Arrays.asList("Zero","One","Two","Three");
+		
+		//findAny()
+		Optional<String> findAnyEle = listOfElements.stream().findAny();
+		System.out.println("findAnyEle :: " + findAnyEle.get());
+		
+		//findAny()
+				Optional<String> findAnyEle = listOfElements.stream().findAny();
+				System.out.println("findAnyEle :: " + findAnyEle.get());
+	}
+
+}

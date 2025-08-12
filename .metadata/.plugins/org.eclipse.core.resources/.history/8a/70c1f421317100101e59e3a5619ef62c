@@ -1,0 +1,24 @@
+package com.coding.interview1;
+
+public class StaticBlockWithFinalVariable {
+
+	public static void main(String[] args) {
+		
+		int i = Integer.MIN_VALUE;
+		
+		System.out.println(i + 1);
+
+		System.out.println(Main.x);
+	}
+}
+
+class Main {
+	
+	public static final int x = 100;
+
+	
+	static {
+		System.out.println("--------------------Main class static bock-------------");
+	}
+
+}

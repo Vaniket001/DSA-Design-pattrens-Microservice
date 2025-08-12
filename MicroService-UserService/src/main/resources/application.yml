@@ -1,0 +1,74 @@
+spring:
+  application:
+    name: USER-SERVICE
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/microservice_2024
+    username: root
+    password: Vishal@80024
+
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  config:
+    import: optional:configserver:http://localhost:9091 # No space after "configserver:"
+
+server:
+  port: 8081
+
+
+management:
+  health:
+    circuitbreakers:
+      enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health
+        
+  endpoint:
+    health:
+      show-details: always                
+resilience4j:
+  circuitbreaker:
+    instances:
+      ratingHotelBreaker:
+        register-health-indicator: true # Registers a health indicator for the circuit breaker
+        event-consumer-buffer-size: 10 # Buffer size for storing circuit breaker events
+        failure-rate-threshold: 50 # Percentage of failures to trigger the circuit breaker
+        minimum-number-of-calls: 5 # Minimum calls required before evaluating failure rate
+        automatic-transition-from-open-to-half-open-enabled: true # Auto transition from open to half-open
+        wait-duration-in-open-state: 6s # Time the circuit stays open before transitioning
+        permitted-number-of-calls-in-half-open-state: 3 # Number of calls allowed in half-open state
+        sliding-window-size: 10 # Size of the sliding window
+        sliding-window-type: COUNT_BASED # Type of sliding window (COUNT_BASED or TIME_BASED)
+
+  retry:
+    instances:
+      ratingHotelService:
+        max-attempts: 3 # Maximum number of retry attempts
+        wait-duration: 2s # Time to wait between retry attempts
+        
+  ratelimiter:
+    instances:
+      userRateLimiter:
+        limit-refresh-period: 4s # Time period for refreshing the rate limit
+        limit-for-period: 2 # Maximum number of calls allowed within the refresh period
+        timeout-duration: 1s # Maximum time to wait for permission if the rate limit is reached     
+
+
+
+
+
+#eureka:
+#  client:
+#    service-url:
+#      defaultZone: http://localhost:8761/eureka/
+#  instance:
+#    hostname: localhost
+#    prefer-ip-address: false

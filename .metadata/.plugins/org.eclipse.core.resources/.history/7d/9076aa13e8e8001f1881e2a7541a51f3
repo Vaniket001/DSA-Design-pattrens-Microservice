@@ -1,0 +1,61 @@
+package coding.dsa.linkedlist;
+
+public class GenericLinkedList<T> {
+	
+	private class Node<T>{
+		private T value;
+		private Node next;
+		
+		public Node(T value) {
+			this.value = value;
+		}
+	}
+	
+	private Node head;
+	private Node tail;
+	private int size;
+	
+	public GenericLinkedList(){
+		this.size = 0;
+	}
+	
+	public int size() {
+		return this.size;
+	}
+	
+	public void addFirst(T value) {
+		Node<T> node = new Node<>(value);
+		node.next = head;
+		head = node;
+		
+		if(tail == null) {
+			tail = head;
+		}
+		size++;
+	}
+	
+	public void addLast(T value) {
+		if(tail == null) {
+			addFirst(value);
+			return;
+		}
+		Node<T> node = new Node<>(value);
+		tail.next = node;
+		tail = node;
+		size++;
+	}
+	
+	public Node<T> get(int index) {
+		return 0;
+	}
+	
+	public void display() {
+		Node<T> temp = head;
+		while(temp != null) {
+			System.out.print(temp.value + " -> ");
+			temp = temp.next;
+		}
+		System.out.println(temp);
+	}
+
+}

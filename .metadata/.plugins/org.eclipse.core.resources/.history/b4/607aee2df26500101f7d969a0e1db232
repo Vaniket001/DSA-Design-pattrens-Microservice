@@ -1,0 +1,32 @@
+package com.project.graph1;
+
+public class Test {
+	
+	public Test() {
+		System.out.println("Constructor ");
+	}
+
+	public static void main(String[] args) {
+		
+		System.out.println("Main Method !!");
+		Test t = new Test();
+	}
+	
+	static {
+		System.out.println("Static Block 1st");
+	}
+	
+	{
+		System.out.println("Instance block 1st");
+	}
+	
+	static {
+		System.out.println("Static Block 2nd");
+	}
+	
+	{
+		System.out.println("Instance block 2nd");
+	}
+	
+
+}

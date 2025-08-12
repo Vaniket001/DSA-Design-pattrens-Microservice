@@ -1,0 +1,18 @@
+package com.coding.stream.nonterminal;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.Optional;
+
+// Terminal Operations
+// forEach(), toArray(), reduce(), collect(), count(), anyMatch(), allMatch(), nonMatch(), findFirst(), findAny() ...
+public class NonTerminalOperationTest {
+
+	public static void main(String[] args) {
+		
+		//reduce()
+		List<String> stringList = Arrays.asList("1","2","3","A","B","C","D");
+		String reduceVal= Optional.of(stringList.stream().reduce((val,combineVal)-> val + combineVal));
+	}
+
+}

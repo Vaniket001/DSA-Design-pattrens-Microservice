@@ -1,0 +1,15 @@
+package coding.dsa.bitwise;
+
+public class BitWiseOperator {
+
+	public static void main(String[] args) {
+		
+		System.out.println("isOddNumber :: " + isOddNumber(5));
+
+	}
+	
+	public static boolean isOddNumber(int binaryNum) {
+		return (binaryNum & 1) == 0;
+	}
+
+}

@@ -1,0 +1,16 @@
+package coding.dsa.sorting;
+
+public class MissingNumber {
+
+	public static void main(String[] args) {
+
+		int arr[] = {5,6,0,2,,4,1};
+
+	}
+
+	public static int findMissingNumber(int arr[]) {
+		return 0;
+		
+	}
+	
+}

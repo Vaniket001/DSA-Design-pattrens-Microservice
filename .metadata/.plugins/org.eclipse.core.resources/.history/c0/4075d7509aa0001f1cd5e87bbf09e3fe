@@ -1,0 +1,30 @@
+package coding.dsa.bitwise;
+
+public class BitWiseOperator {
+
+	public static void main(String[] args) {
+		
+		System.out.println("isOddNumber :: " + isOddNumber(6));
+		
+		int arr[] = {5,1,5,6,6,7,9,1,7};
+		
+		System.out.println("findNonDuplicateNum :: " + findNonDuplicateNum);
+
+	}
+	
+	public static boolean isOddNumber(int num) {
+		return (num & 1) == 1;
+	}
+	
+	public static int findNonDuplicateNum(int arr[]) {
+		
+		int ans = arr[0];
+		
+		for(int i =1; i< arr.length; i++) {
+			ans ^= arr[i];
+		}
+		
+		return ans;
+	}
+
+}

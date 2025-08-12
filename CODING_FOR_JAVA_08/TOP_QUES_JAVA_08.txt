@@ -1,0 +1,140 @@
+Complex Data Transformation:
+--------------------------------------------------------------------------------------------------------
+1.) Given a list of Employee objects, filter employees who earn more than X salary, group them 
+by their department, and then calculate the average salary of employees in each department.
+
+Finding Most Frequent Element:
+--------------------------------------------------------------------------------------------------------
+2.) Given a list of integers, find the most frequent element using streams.
+
+Longest String:
+---------------------------------------------------------------------------------------------------------
+3.) Write a program to find the longest string from a list of strings using streams.
+
+Top-N Elements:
+---------------------------------------------------------------------------------------------------------
+4.) Given a list of numbers, find the top N largest elements using streams.
+
+Optional Chain:
+---------------------------------------------------------------------------------------------------------
+5.) Given an Employee object with nested Address and City objects, write a program to safely fetch
+ the city name using Optional.
+
+Fallback Logic:
+---------------------------------------------------------------------------------------------------------
+6.) Use Optional to retrieve a value from a map, and if the key doesn’t exist, return a default value.
+
+Custom Predicate:
+--------------------------------------------------------------------------------------------------------
+7.) Write a program to filter out all even numbers from a list using a custom Predicate.
+
+Dynamic Comparator:
+--------------------------------------------------------------------------------------------------------
+8.) Implement a dynamic comparator that can compare a list of Employee objects by name, salary,
+ or experience based on a flag.
+
+
+Method Reference:
+--------------------------------------------------------------------------------------------------------
+9.) Refactor a program to replace all lambda expressions with method references.
+
+Custom Functional Interface:
+--------------------------------------------------------------------------------------------------------
+10.) Create a functional interface that calculates the factorial of a number, then implement it 
+using lambda expressions.
+
+
+Prime Numbers:
+--------------------------------------------------------------------------------------------------------
+11.) Use parallel streams to generate all prime numbers up to a given N.
+
+Performance Comparison:
+--------------------------------------------------------------------------------------------------------
+12.) Compare the performance of sequential and parallel streams while processing a large dataset
+ of integers for a sum operation.
+
+
+Partitioning:
+--------------------------------------------------------------------------------------------------------
+13.) Partition a list of integers into even and odd numbers using Collectors.partitioningBy().
+
+Custom Collector:
+--------------------------------------------------------------------------------------------------------
+14.) Implement a custom collector to join strings with a delimiter, prefix, and suffix.
+
+Multi-Level Grouping:
+--------------------------------------------------------------------------------------------------------
+15.) Given a list of Employee objects, group them first by department and then by 
+their designation within each department.
+
+
+Dependency Resolution:
+--------------------------------------------------------------------------------------------------------
+16.) Given a list of tasks with dependencies represented as (Task, Dependency) pairs,
+implement a program to resolve and sort tasks based on their dependencies using streams.
+
+Custom Map Operations:
+--------------------------------------------------------------------------------------------------------
+17.) Write a program that merges two maps, where common keys should combine their values
+ using a specific operation (e.g., sum for integers, concatenation for strings).
+
+18.) FlatMap Challenge:
+---------------------------------------------------------------------------------------------------------
+Given a list of sentences, split each sentence into words and create a list of unique words using flatMap.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

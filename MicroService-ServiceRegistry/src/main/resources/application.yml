@@ -1,0 +1,20 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: ServiceRegistry-MicroService
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+  instance:
+    hostname: localhost  
+    prefer-ip-address: false  
+#  server:
+#    enable-self-preservation: false
+
+#logging:
+#  level:
+#    com.netflix.eureka: DEBUG

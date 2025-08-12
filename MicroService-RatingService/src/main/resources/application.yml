@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: RATING-SERVICE
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/microservice_2024
+    username: root
+    password: Vishal@80024
+
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  config:
+    import: optional:configserver:http://localhost:9091 # No space after "configserver:"
+
+server:
+  port: 8083
+
+#eureka:
+#  client:
+#    service-url:
+#      defaultZone: http://localhost:8761/eureka/
+#  instance:
+#    hostname: localhost
+#    prefer-ip-address: false

@@ -1,0 +1,25 @@
+package com.coding.demo;
+
+public class Test {
+	
+	 private static int abc1 = 10;
+	 
+	 private static final int abc2 = 10;
+	 
+	 private static final int abc3 = 10;
+	 
+	 private static final int abc4 = 10;
+	 
+	 private static  int abc5 = 10;
+	 
+	 private static  int abc6 = 10;
+	 
+	 private static final int abc7 = 10;
+	 
+	 private static final int abc8 = 10;
+	
+	public static void main(String ...args) {
+		
+	}
+
+}

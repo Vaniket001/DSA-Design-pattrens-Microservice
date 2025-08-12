@@ -1,0 +1,9 @@
+package com.project.graph1;
+
+public class Bridge_TarjanAlgo {
+
+	public static void main(String[] args) {
+
+	}
+
+}

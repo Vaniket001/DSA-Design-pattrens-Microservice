@@ -1,0 +1,15 @@
+package coding.dsa.linkedlist;
+
+public class GenericLinkedList<T> {
+	
+	private class Node{
+		
+		private int value;
+		private Node next;
+		
+		public Node(int value) {
+			this.value = value;
+		}
+	}
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.project.graph1.SortestPath&apos; to &apos;SortestPath_Dijkstra&apos;&#x0D;&#x0A;- Original project: &apos;DemoProject&apos;&#x0D;&#x0A;- Original element: &apos;com.project.graph1.SortestPath&apos;&#x0D;&#x0A;- Renamed element: &apos;com.project.graph1.SortestPath_Dijkstra&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;SortestPath&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.project.graph1{SortestPath.java[SortestPath" matchStrategy="1" name="SortestPath_Dijkstra" qualified="false" references="true" similarDeclarations="false" stamp="1752630809213" textual="false" version="1.0"/>
+</session>

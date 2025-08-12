@@ -1,0 +1,29 @@
+package com.coding.interview1;
+
+public class StaticBlockWithFinalVariable {
+
+	public static void main(String[] args) {
+		
+		Integer i1 = 201;
+		Integer i2 = 201;
+		
+		if(i1 == i2) {
+			System.out.println("Both are equal");
+		}else {
+			System.out.println("Both are Un- equal");
+		}
+
+		System.out.println(Main.x);
+	}
+}
+
+class Main {
+	
+	public static final int x = 100;
+
+	
+	static {
+		System.out.println("--------------------Main class static bock-------------");
+	}
+
+}

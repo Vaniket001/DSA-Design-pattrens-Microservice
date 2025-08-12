@@ -1,0 +1,12 @@
+package com.coding.interview;
+
+public class PrintHelloWorld {
+
+	public static void main(String[] args) {
+		
+		// PRINT HELLO WORLD WITHOUT SEMI COLON i.e. -> ;
+		if(System.out.printf("Hello World") == null);
+
+	}
+
+}

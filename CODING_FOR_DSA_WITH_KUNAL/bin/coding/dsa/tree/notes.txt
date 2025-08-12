@@ -1,0 +1,20 @@
+| Tree Type            | Key Feature / Use               |
+| -------------------- | ------------------------------- |
+| General Tree         | Any number of children          |
+| Binary Tree          | Max 2 children                  |
+| BST                  | Ordered binary tree             |
+| AVL Tree             | Self-balancing BST              |
+| Red-Black Tree       | Balanced BST with color rules   |
+| Splay Tree           | Recently accessed moved to root |
+| Treap                | Combines heap and BST           |
+| Segment Tree         | Range query/update              |
+| Fenwick Tree (BIT)   | Prefix/range sums               |
+| N-ary Tree           | N children per node             |
+| Trie                 | String/prefix storage           |
+| B Tree               | Disk-friendly search tree       |
+| B+ Tree              | B Tree with all data in leaves  |
+| Heap (Min/Max)       | Priority queues                 |
+| Decision Tree        | ML classification/regression    |
+| Expression Tree      | Evaluates expressions           |
+| Threaded Binary Tree | Optimized traversal             |
+| Ternary Tree         | 3 children per node             |

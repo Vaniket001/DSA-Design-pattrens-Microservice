@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.library.items.LateFeeCalculation&apos; to &apos;LateFeeCalculatable&apos;&#x0D;&#x0A;- Original project: &apos;01_LIBRARY_SYSTEM_SOLID_PRICIPLE&apos;&#x0D;&#x0A;- Original element: &apos;com.library.items.LateFeeCalculation&apos;&#x0D;&#x0A;- Renamed element: &apos;com.library.items.LateFeeCalculatable&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;LateFeeCalculation&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.library.items{LateFeeCalculation.java[LateFeeCalculation" matchStrategy="1" name="LateFeeCalculatable" qualified="false" references="true" similarDeclarations="false" stamp="1742183305756" textual="false" version="1.0"/>
+</session>

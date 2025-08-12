@@ -1,0 +1,26 @@
+package com.project.graph1;
+
+import java.util.ArrayList;
+
+public class BFSGraph {
+
+	public static void main(String[] args) {
+
+	}
+	
+	public static void createGraph(ArrayList<Edge>[] graph) {
+		for(int i = 0; i < graph.length; i++) {
+			graph[i] = new ArrayList<>();
+		}
+	}
+
+	public static class Edge{
+		private int src;
+		private int dest;
+		
+		public Edge(int src, int dest) {
+			this.src = src;
+			this.dest = dest;
+		}
+	}
+}

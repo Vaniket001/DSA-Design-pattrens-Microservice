@@ -1,0 +1,13 @@
+package com.coding.demo;
+
+public class Test {
+	
+	 private static abc1 = 10;
+	 
+	 private static int abc = 10;
+	
+	public static void main(String ...args) {
+		
+	}
+
+}

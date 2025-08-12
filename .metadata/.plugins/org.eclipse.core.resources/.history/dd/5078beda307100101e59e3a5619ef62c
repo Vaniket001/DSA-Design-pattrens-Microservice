@@ -1,0 +1,35 @@
+package com.coding.interview1;
+
+public class StaticBlockWithFinalVariable {
+
+	public static void main(String[] args) {
+		
+		double d = Double.MIN_VALUE;// 
+		int i = Integer.MIN_VALUE; // -1273211
+		
+		if(d < 0) {
+			System.out.println("Less");
+		}else {
+			System.out.println("Greater");
+		}
+		
+		if(i < 0) {
+			System.out.println("Less i");
+		}else {
+			System.out.println("Greater i");
+		}
+
+		System.out.println(Main.x);
+	}
+}
+
+class Main {
+	
+	public static final int x = 100;
+
+	
+	static {
+		System.out.println("--------------------Main class static bock-------------");
+	}
+
+}

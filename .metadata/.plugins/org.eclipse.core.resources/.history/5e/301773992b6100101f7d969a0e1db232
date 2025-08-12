@@ -1,0 +1,9 @@
+package com.project.graph1;
+
+public class SortestPath {
+
+	public static void main(String[] args) {
+
+	}
+
+}

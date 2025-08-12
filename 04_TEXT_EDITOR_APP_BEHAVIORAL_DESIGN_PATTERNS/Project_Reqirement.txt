@@ -1,0 +1,10 @@
+PROBLEM STATEMENT
+-----------------
+
+Requirements
+------------
+Develop a text editor application in java that allows users to input text and
+apply different formatting styles (e.g: uppercase, lowercase). Also there
+should be system waiting for the text to be updated. Everytime a text is updated,
+the text editor should notify the obersers. Also the text formatting operations
+should be encapsulated and execite them on the editor's text.

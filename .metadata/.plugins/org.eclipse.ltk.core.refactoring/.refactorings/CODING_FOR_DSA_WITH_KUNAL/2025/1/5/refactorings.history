@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;MergeSort.java&apos; to &apos;CODING_FOR_DSA_WITH_KUNAL/src/coding.dsa.recursion.sorting&apos;&#x0D;&#x0A;- Original project: &apos;CODING_FOR_DSA_WITH_KUNAL&apos;&#x0D;&#x0A;- Destination element: &apos;CODING_FOR_DSA_WITH_KUNAL/src/coding.dsa.recursion.sorting&apos;&#x0D;&#x0A;- Original element: &apos;coding.dsa.sorting.MergeSort.java&apos;" description="Copy compilation unit" destination="/src&lt;coding.dsa.recursion.sorting" element1="/src&lt;coding.dsa.sorting{MergeSort.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1738211189723" units="1" version="1.0"/>
+</session>

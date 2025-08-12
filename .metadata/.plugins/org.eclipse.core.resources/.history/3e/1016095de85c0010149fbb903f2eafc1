@@ -1,0 +1,22 @@
+package com.project.graph1;
+
+import java.util.ArrayList;
+
+public class Classroom {
+
+	public static void main(String[] args) {
+		int v = 4;
+		
+		ArrayList<Edge>[] graph = new ArrayList[v];
+	}
+
+	public static class Edge{
+		private int src;
+		private int dest;
+		
+		public Edge(int src, int dest) {
+			this.src = src;
+			this.dest = dest;
+		}
+	}
+}

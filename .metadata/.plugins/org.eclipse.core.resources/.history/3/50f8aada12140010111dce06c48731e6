@@ -1,0 +1,25 @@
+package coding.dsa.linkedlist.questions;
+
+public class ReorderList {
+
+	public static void main(String[] args) {
+		
+		Node n1 = new Node(1);
+		Node n2 = new Node(2);
+		Node n3 = new Node(3);
+		Node n4 = new Node(4);
+		Node n5 = new Node(5);
+
+	}
+	
+	static private class Node{	
+		int value;
+		Node next;
+		
+		public Node() {}
+		public Node(int value) {
+			this.value = value;
+		}
+	}
+
+}

@@ -1,0 +1,19 @@
+package com.project.graph1;
+
+public class SortestPath {
+
+	public static void main(String[] args) {
+
+	}
+
+	
+	public static class Edge{
+		private int src;
+		private int dest;
+		
+		public Edge(int src, int dest) {
+			this.src = src;
+			this.dest = dest;
+		}
+	}
+}

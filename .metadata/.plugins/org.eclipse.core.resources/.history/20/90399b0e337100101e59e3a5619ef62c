@@ -1,0 +1,33 @@
+package com.coding.interview1;
+
+public class StaticBlockWithFinalVariable {
+
+	public static void main(String[] args) {
+		
+
+		System.out.println(Main.x);
+		
+		StaticBlockWithFinalVariable.m1(10);
+	}
+	
+	public static void m1(long l) {
+		System.out.println("l :: " + l);
+	}
+	
+	public static void m1(int i) {
+		System.out.println("i :: " + i);
+	}
+	
+}
+
+class Main {
+	
+	public static final int x = 100;
+//	public static int x = 100;
+
+	
+	static {
+		System.out.println("--------------------Main class static bock-------------");
+	}
+
+}

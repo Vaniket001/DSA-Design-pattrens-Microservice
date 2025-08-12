@@ -1,0 +1,45 @@
+package com.coding.interview;
+
+public class PrintOneToHundred {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+//		printOneToHundred();
+//		printOneToHundred1();
+		
+		printNumbersWitoutLoops(1);
+	}
+
+	// Without using any numbers...
+	public static void printOneToHundred() {
+		
+		int one = 'a'/'a';
+		String val = "abcdefghij";
+		for(int i = one ;i <=val.length()*val.length(); i++) {
+			System.out.println(i);
+		}
+	}
+	
+	// Without using any numbers...
+		public static void printOneToHundred1() {
+			
+			int one = 'a'/'a';
+			
+			// ACS Values -> a= 97, b=98, c=99, d=100
+			for(int i = one ;i <='d'; i++) {
+				System.out.println(i);
+			}
+		}
+		
+		// Print 1 to 100 without using loops
+		public static void printNumbersWitoutLoops(int n) {
+			
+			if(n > 100) {
+				return;
+			}
+			System.out.println(n);
+			printNumbersWitoutLoops(n +1);
+		}
+		
+}

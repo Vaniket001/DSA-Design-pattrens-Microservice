@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.project.Predicate&apos; to &apos;CPredicate&apos;&#x0D;&#x0A;- Original project: &apos;DemoProject&apos;&#x0D;&#x0A;- Original element: &apos;com.project.Predicate&apos;&#x0D;&#x0A;- Renamed element: &apos;com.project.CPredicate&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Predicate&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.project{Predicate.java[Predicate" matchStrategy="1" name="CPredicate" qualified="false" references="true" similarDeclarations="false" stamp="1737302889141" textual="false" version="1.0"/>
+</session>

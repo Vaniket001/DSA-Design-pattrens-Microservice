@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;CODING_FOR_DSA&apos; to &apos;CODING_FOR_DSA_WITH_KUNAL&apos;&#x0D;&#x0A;- Original element: &apos;CODING_FOR_DSA&apos;&#x0D;&#x0A;- Renamed element: &apos;CODING_FOR_DSA&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;CODING_FOR_DSA&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=CODING_FOR_DSA" name="CODING_FOR_DSA_WITH_KUNAL" references="true" stamp="1727622547713" version="1.0"/>
+</session>

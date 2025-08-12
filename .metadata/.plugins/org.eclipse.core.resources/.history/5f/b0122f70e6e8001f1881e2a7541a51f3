@@ -1,0 +1,24 @@
+package coding.dsa.linkedlist;
+
+public class GenericLinkedListMain {
+
+	// size()
+	//addFirst(int value)
+	//addLast(int value)
+	//add(int value, int index)
+	//deleteFirst()
+	//deleteLast()
+	//delete(int index)
+	//get(int index)
+	//display()
+	public static void main(String[] args) {
+
+		GenericLinkedList<Integer> list = new GenericLinkedList<>();
+		
+//		list.addFirst(11);
+		list.addLast(100);
+		
+		System.out.println(list.size());
+	}
+
+}

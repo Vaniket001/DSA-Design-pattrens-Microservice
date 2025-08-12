@@ -1,0 +1,11 @@
+package coding.dsa.sorting;
+
+public class BubbleSort {
+
+	public static void main(String[] args) {
+		
+		int arr[] = {9,5,7,3,1,15,21,11};
+
+	}
+
+}

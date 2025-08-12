@@ -1,0 +1,22 @@
+PROBLEM STATEMENT
+-----------------
+
+Develop a system for a fictional online platform called "StepWorld".
+The system should include the management of listings, user accounts, and the ordering process.
+
+Requirements
+------------
+1. User Management
+------------------
+ - Users can create accounts with unique user name and password.
+ - Implement user authentication and authorization mechanisms.
+ 
+2. Product Management
+------------------
+ - Products have different categories (electronics, clothing,groceries, etc.)
+ - Implement a system to add new products to the platform.
+ 
+3. Ordering Processing
+------------------
+ - User can add product to their cart and place orders.
+ - Each order should contain details of the products, quantities, and total price.
